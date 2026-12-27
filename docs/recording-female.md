@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 786 recorded so far.
+For a woman: these are the forms a woman says. 0 of 818 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -976,3 +976,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `431d5d8e3f` | hun | hoon | name of ’ (letter) |  |
 | `5c31e85147` | selvfølgelig | sel-FÖL-lee | name of … (letter) |  |
 | `7f12645e7b` | Selvfølgelig! | sel-FÖL-lee! | example for …: Of course! |  |
+
+## Short texts
+
+| File name | Danish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `e304fa8d9f` | åbent | AW-buhnt | Signs in town: Open |  |
+| `99a8ffb95d` | lukket i dag | LOO-guhdh ee day | Signs in town: Closed today |  |
+| `ea092410a2` | toilet | TO-i-luhdh | Signs in town: Toilet |  |
+| `23353094c7` | apotek | A-po-tuhk | Signs in town: Pharmacy |  |
+| `a747c60feb` | hej! jeg hedder Freja. | high! yigh HAY-dhah FRIGH-a. | Freja introduces herself: Hello! My name is Freja. |  |
+| `73fb23c7cc` | jeg bor i København. | yigh bor ee köb-uhn-HOWN. | Freja introduces herself: I live in Copenhagen. |  |
+| `69c17e37dc` | jeg er tredive, og jeg er lærer. | yigh air TREDH-vuh, aw yigh air LAY-rah. | Freja introduces herself: I'm thirty, and I'm a teacher. |  |
+| `115e401a84` | jeg er gift, og jeg har to børn. | yigh air geeft, aw yigh hah toh börn. | Freja introduces herself: I'm married and I have two children. |  |
+| `98c218c7fa` | jeg kan godt lide musik. | yigh ka got LEE-dhuh moo-SEEK. | Freja introduces herself: I like music. |  |
+| `dd275fefb3` | gå på marked, er du sød. | gaw paw MAH-guhdh, air doo södh. | A shopping list: Please go to the market. |  |
+| `950b6746a7` | vi har brug for brød, mælk og æg. | vee hah broo for brödh, melk aw eg. | A shopping list: We need bread, milk and eggs. |  |
+| `4537ef7f11` | og et kilo tomater. | aw it KEE-loh toh-MAY-dah. | A shopping list: And a kilo of tomatoes. |  |
+| `04ffe70f89` | køb ikke fisk: det er for dyrt. | köb IG-uh fisk: day air for dürt. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `90e180089b` | tak! vi ses i aften. | tahk! vee says ee AHF-tuhn. | A shopping list: Thank you! See you this evening. |  |
+| `0b05ba3481` | hej! jeg er i Aarhus nu. | high! yigh air ee OR-hoos noo. | A message from Aarhus: Hi! I'm in Aarhus now. |  |
+| `57d834bb70` | det er første gang, jeg er her, og det er meget smukt. | day air FÖR-stuh gahng, yigh air hair, aw day air MIGH-uhdh smokt. | A message from Aarhus: This is my first time here, and it's very beautiful. |  |
+| `aae442f1f3` | i går var jeg på museum. | ee gor vah yigh paw moo-SAY-om. | A message from Aarhus: Yesterday I went to the museum. |  |
+| `65b2f5da4f` | maden er meget god, og den er billig. | MA-dhuhn air MIGH-uhdh goh, aw den air BEE-lee. | A message from Aarhus: The food is very good, and it's cheap. |  |
+| `b91e204156` | i morgen bliver det regnvejr, derfor bliver jeg på hotellet. | ee MORN bleer day RIGHN-vair, DAIR-for bleer yigh paw hoh-TEL-uhdh. | A message from Aarhus: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `1ac784ca9c` | jeg savner dig! | yigh SOW-nah digh! | A message from Aarhus: I miss you! |  |
+| `109f0a3361` | hej, skat! hvordan har du det i dag? | high, skat! vor-DAN hah doo day ee day? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `540169e715` | din mor siger, at du har feber. | deen mor SEE-ah, a doo hah FAY-bah. | A message from Grandma: Your mum says you have a fever. |  |
+| `4c137df770` | drik te, og sov meget. | drik tay, aw sow MIGH-uhdh. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `be3a636cd0` | gå ikke på arbejde i morgen. | gaw IG-uh paw AH-bigh-duh ee MORN. | A message from Grandma: Don't go to work tomorrow. |  |
+| `fcce3ffb00` | jeg beder for dig. | yigh BAY-dhah for digh. | A message from Grandma: I'm praying for you. |  |
+| `4980cd86dd` | god bedring! Gud velsigne dig! | goh BEDH-ring! goodh vel-SEE-nuh digh! | A message from Grandma: Get well soon. God bless you! |  |
+| `5fff68c7dd` | en dag gik Anna på marked. | ayn day geek A-na paw MAH-guhdh. | The lost wallet: One day Anna went to the market. |  |
+| `deecdc6089` | pludselig sagde hun: "hvor er min pung?" | PLOO-suh-lee SAG-duh hoon: "vor air meen pong?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `709a19fb3f` | hun var meget bekymret. | hoon vah MIGH-uhdh buh-KÜM-ruhdh. | The lost wallet: She was very worried. |  |
+| `941764865b` | en mand sagde: "er det din pung?" | ayn man SAG-duh: "air day deen pong?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `1d4079b961` | "ja! tak!" sagde Anna. | "ya! tahk!" SAG-duh A-na. | The lost wallet: “Yes! Thank you!” said Anna. |  |
+| `3403cc302a` | til sidst var hun glad. "gudskelov!" | til sist vah hoon gladh. "goodh-skuh-LOW!" | The lost wallet: In the end she was happy. “Thank God!” |  |

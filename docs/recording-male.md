@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 786 recorded so far.
+For a man: these are the forms a man says. 0 of 801 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -976,3 +976,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `431d5d8e3f` | hun | hoon | name of ’ (letter) |  |
 | `5c31e85147` | selvfølgelig | sel-FÖL-lee | name of … (letter) |  |
 | `7f12645e7b` | Selvfølgelig! | sel-FÖL-lee! | example for …: Of course! |  |
+
+## Short texts
+
+| File name | Danish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `e304fa8d9f` | åbent | AW-buhnt | Signs in town: Open |  |
+| `99a8ffb95d` | lukket i dag | LOO-guhdh ee day | Signs in town: Closed today |  |
+| `ea092410a2` | toilet | TO-i-luhdh | Signs in town: Toilet |  |
+| `23353094c7` | apotek | A-po-tuhk | Signs in town: Pharmacy |  |
+| `50ae35e893` | hej! undskyld, jeg kommer for sent. | high! ON-skül, yigh KOM-ah for saynt. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `e21676470a` | det regner meget. | day RIGH-nah MIGH-uhdh. | A friend who's late: It's raining a lot. |  |
+| `7ac641c22f` | jeg er i bussen. | yigh air ee BOO-suhn. | A friend who's late: I'm on the bus. |  |
+| `be616b69df` | jeg er på caféen om ti minutter. | yigh air paw CA-fay-uhn om tee mee-NOO-dah. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `5d65f742fc` | jeg er meget sulten! vi ses! | yigh air MIGH-uhdh SOOL-tuhn! vee says! | A friend who's late: I'm very hungry! See you soon! |  |
+| `5fff68c7dd` | en dag gik Anna på marked. | ayn day geek A-na paw MAH-guhdh. | The lost wallet: One day Anna went to the market. |  |
+| `deecdc6089` | pludselig sagde hun: "hvor er min pung?" | PLOO-suh-lee SAG-duh hoon: "vor air meen pong?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `709a19fb3f` | hun var meget bekymret. | hoon vah MIGH-uhdh buh-KÜM-ruhdh. | The lost wallet: She was very worried. |  |
+| `941764865b` | en mand sagde: "er det din pung?" | ayn man SAG-duh: "air day deen pong?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `1d4079b961` | "ja! tak!" sagde Anna. | "ya! tahk!" SAG-duh A-na. | The lost wallet: “Yes! Thank you!” said Anna. |  |
+| `3403cc302a` | til sidst var hun glad. "gudskelov!" | til sist vah hoon gladh. "goodh-skuh-LOW!" | The lost wallet: In the end she was happy. “Thank God!” |  |

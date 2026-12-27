@@ -685,3 +685,17 @@ return {
   "østerstrand": L("the eastern shore", ["eastern", "shore"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "toilet": { en: "a toilet", match: ["toilet"] },
+  "apotek": { en: "a pharmacy", match: ["pharmacy"] },
+  "caféen": { en: "the café", match: ["the café"] },
+  "brød": { en: "bread", match: ["bread"] },
+  "køb": { en: "buy!", match: ["buy"] },
+  "aften": { en: "evening (i aften: this evening)", match: ["evening"] },
+  "skat": { en: "treasure; darling, dear", match: ["dear"] },
+  "din": { en: "your", match: ["your"] },
+  "drik": { en: "drink!", match: ["drink"] },
+  "sagde": { en: "said", match: ["said"] },
+});
